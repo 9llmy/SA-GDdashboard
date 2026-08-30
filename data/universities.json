@@ -156,5 +156,20 @@
   "scope": "women_only_partial_year",
   "scope_note_ar": "جامعة للطالبات — يشمل 1446هـ كاملة و1447هـ جزئياً (بلا بكالوريوس)",
   "scope_note_en": "Women-only university — full 1446 AH plus partial 1447 AH (no bachelor's)"
+},
+{
+  "university_ar": "جامعة الإمام عبدالرحمن بن فيصل",
+  "university_en": "Imam Abdulrahman bin Faisal University",
+  "region_key": "eastern",
+  "region_ar": "المنطقة الشرقية",
+  "region_en": "Eastern Province",
+  "year": 2025,
+  "graduates": 7196,
+  "female": 5634,
+  "male": 1562,
+  "saudi": 7051,
+  "non_saudi": 145,
+  "has_gender": true,
+  "has_nationality": true
 }
 ]
