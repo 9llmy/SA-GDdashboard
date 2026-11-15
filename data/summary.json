@@ -1,7 +1,7 @@
 {
-"total_graduates": 77361,
-"universities": 12,
-"regions_covered": 6,
+  "total_graduates": 81795,
+  "universities": 13,
+  "regions_covered": 6,
   "regions_total": 13,
   "years": [2024, 2025, 2026],
   "year_range": "2024–2026",
@@ -10,16 +10,16 @@
   "year_note_en": "Figures combine different publication years (2024–2026) and are not a single-year snapshot.",
   
   "gender": {
-  "available_for": 10,
-  "graduates_covered": 67689,
-  "female": 43186,
-  "male": 24503
-},
-"nationality": {
-  "available_for": 4,
-  "graduates_covered": 20345,
-  "saudi": 20027,
-  "non_saudi": 318
-},
+    "available_for": 10,
+    "graduates_covered": 67689,
+    "female": 43186,
+    "male": 24503
+  },
+  "nationality": {
+    "available_for": 5,
+    "graduates_covered": 24779,
+    "saudi": 24412,
+    "non_saudi": 367
+  },
   "source": "open.data.gov.sa"
 }

@@ -171,5 +171,21 @@
   "non_saudi": 145,
   "has_gender": true,
   "has_nationality": true
+},
+{
+  "university_ar": "جامعة شقراء",
+  "university_en": "Shaqra University",
+  "region_key": "riyadh",
+  "region_ar": "الرياض",
+  "region_en": "Riyadh",
+  "year": 2024,
+  "hijri_year": 1445,
+  "graduates": 4434,
+  "female": null,
+  "male": null,
+  "saudi": 4385,
+  "non_saudi": 49,
+  "has_gender": false,
+  "has_nationality": true
 }
 ]
