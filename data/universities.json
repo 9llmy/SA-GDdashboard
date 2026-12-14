@@ -187,5 +187,23 @@
   "non_saudi": 49,
   "has_gender": false,
   "has_nationality": true
+},
+{
+  "university_ar": "جامعة الأمير مساعد بن عبدالرحمن",
+  "university_en": "Prince Musaed bin Abdulrahman University",
+  "region_key": "riyadh",
+  "region_ar": "الرياض",
+  "region_en": "Riyadh",
+  "year": 2025,
+  "graduates": 6402,
+  "female": 2905,
+  "male": 2763,
+  "saudi": 5180,
+  "non_saudi": 488,
+  "has_gender": true,
+  "has_nationality": true,
+  "scope": "multi_campus",
+  "scope_note_ar": "الجامعة السعودية الإلكترونية سابقاً — فروع في عدة مناطق، محسوبة على المقر الرئيس. الجنس والجنسية غير منشورين للماجستير (734)",
+  "scope_note_en": "Formerly Saudi Electronic University — multi-campus, counted at its Riyadh HQ. Gender and nationality not published for master's (734)"
 }
 ]

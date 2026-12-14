@@ -14,6 +14,10 @@ const SCOPE_LABELS = {
     ar: " (طالبات · سنة جزئية)",
     en: " (women · partial year)",
   },
+    multi_campus: {
+    ar: " (متعددة الفروع)",
+    en: " (multi-campus)",
+  },
 };
 
 export default function UniversitiesChart() {
