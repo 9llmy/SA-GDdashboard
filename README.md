@@ -71,7 +71,7 @@ Saudi universities publish graduate figures on the [Saudi Open Data Platform](ht
 | University of Jeddah | Makkah | 3,916 | 2026 | |
 | Qassim University | Al-Qassim | 3,784 | 2025 | |
 | Al-Jouf University | Al-Jouf | 3,247 | 2025 | 72% female — highest |
-| King Abdulaziz University | Makkah | 3,105 | 2025 | **Postgraduate only** |
+| King Abdulaziz University | Makkah | 14,979 | 2023 | |
 
 > ⚠️ **Read the numbers carefully.** Figures combine publication years 2024–2026 and are not a single-year snapshot. Riyadh accounts for 49% of the total simply because three of the ten universities loaded so far are there. King Abdulaziz — the Kingdom's largest university — appears near the bottom because only its postgraduate file is published. These reflect the state of publishing, not the actual distribution of Saudi graduates.
 
@@ -129,6 +129,7 @@ Every publisher needed different handling. Documented here because the cleaning 
 | Islamic University of Madinah — postgraduate | Published as a **cumulative register** (15,752 as of Q2 2026), not an annual count. Four quarterly snapshots confirm it: totals only ever rise, with zero decreases across 300+ matched rows. Mixing a multi-decade stock with single-year figures would distort every comparison. |
 | King Abdulaziz — bachelor's file | Counts **enrolled students** (66,656, including 16,207 first-years), not graduates, and carries no year level to filter on. The postgraduate file from the same university is included. |
 | Al-Jouf — two 1447 AH track files | Classify by academic track rather than college — a technical-college convention Al-Jouf does not use elsewhere — and cover a different year than the main file. |
+| King Abdulaziz — 2025 postgraduate file | Superseded by the 2023 semester files, which cover every degree level. Kept out rather than combined, since mixing two years for one university would double-count nothing but misdate everything. |
 
 Excluding data is a finding, not a gap. These files are well-formed; they simply answer a different question than the rest of the dataset.
 

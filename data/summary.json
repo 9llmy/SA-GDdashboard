@@ -1,25 +1,26 @@
 {
-  "total_graduates": 88197,
+"total_graduates": 100071,
 "universities": 14,
 "regions_covered": 6,
-  "regions_total": 13,
-  "years": [2024, 2025, 2026],
-  "year_range": "2024–2026",
-  "mixed_years": true,
-  "year_note_ar": "الأرقام مجمّعة من سنوات نشر مختلفة (2024–2026) ولا تمثل سنة واحدة.",
-  "year_note_en": "Figures combine different publication years (2024–2026) and are not a single-year snapshot.",
-  
- "gender": {
+"regions_total": 13,
+"years": [2023, 2024, 2025, 2026],
+"year_range": "2023–2026",
+"mixed_years": true,
+"year_note_ar": "الأرقام مجمّعة من سنوات نشر مختلفة (2023–2026) ولا تمثل سنة واحدة.",
+"year_note_en": "Figures combine different publication years (2023–2026) and are not a single-year snapshot.",
+
+"gender": {
   "available_for": 11,
-  "graduates_covered": 73357,
-  "female": 46091,
-  "male": 27266
+  "graduates_covered": 85231,
+  "female": 53130,
+  "male": 32101
 },
+
 "nationality": {
   "available_for": 6,
-  "graduates_covered": 30447,
-  "saudi": 29592,
-  "non_saudi": 855
+  "graduates_covered": 42321,
+  "saudi": 40591,
+  "non_saudi": 1730
 },
-  "source": "open.data.gov.sa"
+"source": "open.data.gov.sa"
 }
