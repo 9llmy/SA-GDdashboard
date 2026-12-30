@@ -3,7 +3,7 @@
 { "region_key": "makkah", "region_ar": "مكة المكرمة", "region_en": "Makkah", "graduates": 18895, "universities": 2, "has_data": true },
 { "region_key": "hail", "region_ar": "حائل", "region_en": "Hail", "graduates": 6976, "universities": 1, "has_data": true },
 { "region_key": "eastern", "region_ar": "المنطقة الشرقية", "region_en": "Eastern Province", "graduates": 18460, "universities": 3, "has_data": true },
-{ "region_key": "madinah", "region_ar": "المدينة المنورة", "region_en": "Madinah", "graduates": 0, "universities": 0, "has_data": false },
+{ "region_key": "madinah", "region_ar": "المدينة المنورة", "region_en": "Madinah", "graduates": 10154, "universities": 1, "has_data": true },
 { "region_key": "qassim", "region_ar": "القصيم", "region_en": "Al-Qassim", "graduates": 3784, "universities": 1, "has_data": true }, 
 { "region_key": "najran", "region_ar": "نجران", "region_en": "Najran", "graduates": 3305, "universities": 1, "has_data": true },
 { "region_key": "asir", "region_ar": "عسير", "region_en": "Asir", "graduates": 4389, "universities": 1, "has_data": true },

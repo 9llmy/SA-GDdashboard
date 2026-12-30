@@ -244,5 +244,21 @@
   "male": 1027,
   "has_gender": true,
   "has_nationality": false
+},
+{
+  "university_ar": "جامعة طيبة",
+  "university_en": "Taibah University",
+  "region_key": "madinah",
+  "region_ar": "المدينة المنورة",
+  "region_en": "Madinah",
+  "year": 2026,
+  "hijri_year": 1447,
+  "graduates": 10154,
+  "female": 7197,
+  "male": 2957,
+  "saudi": 9959,
+  "non_saudi": 195,
+  "has_gender": true,
+  "has_nationality": true
 }
 ]
