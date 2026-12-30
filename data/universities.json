@@ -215,5 +215,20 @@
   "male": 1317,
   "has_gender": true,
   "has_nationality": false
+},
+{
+  "university_ar": "جامعة الحدود الشمالية",
+  "university_en": "Northern Border University",
+  "region_key": "northern",
+  "region_ar": "الحدود الشمالية",
+  "region_en": "Northern Borders",
+  "year": 2025,
+  "graduates": 2473,
+  "female": 1734,
+  "male": 739,
+  "saudi": 2416,
+  "non_saudi": 57,
+  "has_gender": true,
+  "has_nationality": true
 }
 ]
