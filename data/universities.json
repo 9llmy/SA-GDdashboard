@@ -202,5 +202,18 @@
   "scope": "multi_campus",
   "scope_note_ar": "الجامعة السعودية الإلكترونية سابقاً — فروع في عدة مناطق، محسوبة على المقر الرئيس. الجنس والجنسية غير منشورين للماجستير (734)",
   "scope_note_en": "Formerly Saudi Electronic University — multi-campus, counted at its Riyadh HQ. Gender and nationality not published for master's (734)"
+},
+{
+  "university_ar": "جامعة بيشة",
+  "university_en": "University of Bisha",
+  "region_key": "asir",
+  "region_ar": "عسير",
+  "region_en": "Asir",
+  "year": 2025,
+  "graduates": 4389,
+  "female": 3072,
+  "male": 1317,
+  "has_gender": true,
+  "has_nationality": false
 }
 ]
