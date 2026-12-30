@@ -276,5 +276,23 @@
   "non_saudi": 518,
   "has_gender": true,
   "has_nationality": true
+},
+{
+  "university_ar": "جامعة تبوك",
+  "university_en": "University of Tabuk",
+  "region_key": "tabuk",
+  "region_ar": "تبوك",
+  "region_en": "Tabuk",
+  "year": 2025,
+  "graduates": 2393,
+  "female": 1606,
+  "male": 787,
+  "saudi": 2358,
+  "non_saudi": 35,
+  "has_gender": true,
+  "has_nationality": true,
+  "scope": "single_term",
+  "scope_note_ar": "فصل دراسي واحد — نُشرت فصول أخرى لم يُتحقق من سنتها",
+  "scope_note_en": "One semester — other semesters published, year not verified"
 }
 ]

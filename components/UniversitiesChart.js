@@ -18,6 +18,10 @@ const SCOPE_LABELS = {
     ar: " (متعددة الفروع)",
     en: " (multi-campus)",
   },
+  single_term: {
+    ar: " (فصل واحد)",
+    en: " (one semester)",
+  },
 };
 
 export default function UniversitiesChart() {

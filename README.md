@@ -72,6 +72,7 @@ Saudi universities publish graduate figures on the [Saudi Open Data Platform](ht
 | Qassim University | Al-Qassim | 3,784 | 2025 | |
 | Al-Jouf University | Al-Jouf | 3,247 | 2025 | 72% female — highest |
 | King Abdulaziz University | Makkah | 14,979 | 2023 | |
+| University of Tabuk | Tabuk | 2,393 | 2025 | One semester |
 
 > ⚠️ **Read the numbers carefully.** Figures combine publication years 2024–2026 and are not a single-year snapshot. Riyadh accounts for 49% of the total simply because three of the ten universities loaded so far are there. King Abdulaziz — the Kingdom's largest university — appears near the bottom because only its postgraduate file is published. These reflect the state of publishing, not the actual distribution of Saudi graduates.
 
@@ -110,6 +111,9 @@ Every publisher needed different handling. Documented here because the cleaning 
 | Degree level listed as a "college" row | Prince Sattam | Excluded, amount reported |
 | Dual-enrolled high-school students | Jeddah | Excluded — not university graduates |
 | Campus suffixes splitting one college (`الهندسة بالخرج`) | Prince Sattam | Merged to the base college |
+| Subtotal row after every college, plus a grand total | Tabuk | Only programme rows summed; all published totals reconcile |
+| Three semester-level file sets (2,393 / 1,729 / 1,935), no year labels; one set uses a different template | Tabuk | Only the first set is counted and labelled "one semester"; combining would risk mixing years |
+| Two gender files, one per year (2025 and 2026), year labels not in the files | Northern Border | Used the file matching the nationality and faculty totals (2,473); year recorded as 2025, unverified |
 
 **Nothing is estimated or imputed.** A university that didn't publish gender contributes `null`, not a guess.
 
