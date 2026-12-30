@@ -260,5 +260,21 @@
   "non_saudi": 195,
   "has_gender": true,
   "has_nationality": true
+},
+{
+  "university_ar": "جامعة الملك خالد",
+  "university_en": "King Khalid University",
+  "region_key": "asir",
+  "region_ar": "عسير",
+  "region_en": "Asir",
+  "year": 2026,
+  "hijri_year": 1447,
+  "graduates": 12551,
+  "female": 8049,
+  "male": 4502,
+  "saudi": 12033,
+  "non_saudi": 518,
+  "has_gender": true,
+  "has_nationality": true
 }
 ]

@@ -1,12 +1,12 @@
 [
-  { "degree_ar": "بكالوريوس", "graduates": 57245, "female": 33437, "male": 19878 },
-  { "degree_ar": "دبلوم متوسط", "graduates": 15239, "female": 10526, "male": 4713 },
-  { "degree_ar": "ماجستير", "graduates": 5891, "female": 2958, "male": 2199 },
+  { "degree_ar": "بكالوريوس", "graduates": 62959, "female": 36546, "male": 22483 },
+  { "degree_ar": "دبلوم متوسط", "graduates": 21110, "female": 14965, "male": 6145 },
+  { "degree_ar": "ماجستير", "graduates": 6619, "female": 3315, "male": 2570 },
   { "degree_ar": "ماجستير تنفيذي", "graduates": 1236, "female": 550, "male": 686 },
-  { "degree_ar": "دكتوراه", "graduates": 917, "female": 522, "male": 395 },
+  { "degree_ar": "دكتوراه", "graduates": 1041, "female": 596, "male": 445 },
   { "degree_ar": "زمالة", "graduates": 172, "female": 72, "male": 100 },
-  { "degree_ar": "دبلوم عالي", "graduates": 315, "female": 127, "male": 188 },
+  { "degree_ar": "دبلوم عالي", "graduates": 316, "female": 128, "male": 188 },
   { "degree_ar": "دبلوم طبي", "graduates": 18, "female": 8, "male": 10 },
-  { "degree_ar": "دبلوم مشارك", "graduates": 2331, "female": 1142, "male": 1189 },
-  { "degree_ar": "دبلوم", "graduates": 9768, "female": 6362, "male": 3406 }
+  { "degree_ar": "دبلوم مشارك", "graduates": 2414, "female": 1211, "male": 1203 },
+  { "degree_ar": "دبلوم", "graduates": 9798, "female": 6362, "male": 3436 }
 ]
