@@ -230,5 +230,19 @@
   "non_saudi": 57,
   "has_gender": true,
   "has_nationality": true
+},
+{
+  "university_ar": "جامعة نجران",
+  "university_en": "Najran University",
+  "region_key": "najran",
+  "region_ar": "نجران",
+  "region_en": "Najran",
+  "year": 2024,
+  "hijri_year": 1445,
+  "graduates": 3305,
+  "female": 2278,
+  "male": 1027,
+  "has_gender": true,
+  "has_nationality": false
 }
 ]
